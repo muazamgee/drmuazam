@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Muazam's Homeopathy | Gulberg Lahore | Trusted Homeopathic Care</title>
+    <!-- Font Awesome 6 (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+        }
+
+        body {
+            background: #fbfbfb;
+            color: #1f2a3a;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ========== HEADER & NAV ========== */
+        header {
+            background: #ffffff;
+            box-shadow: 0 6px 18px rgba(0, 20, 30, 0.05);
+            padding: 14px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-flex {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            background: #0b4f6c;
+            color: #fff;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+        }
+
+        .logo-text h1 {
+            font-size: 1.7rem;
+            font-weight: 700;
+            color: #0b4f6c;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-text span {
+            font-size: 0.85rem;
+            color: #3e5a6b;
+            display: block;
+            font-weight: 400;
+            letter-spacing: 0.3px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+            font-weight: 500;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #1f2a3a;
+            transition: 0.2s;
+            font-size: 1rem;
+        }
+
+        .nav-links a:hover {
+            color: #0b4f6c;
+        }
+
+        .whatsapp-btn-header {
+            background: #25D366;
+            color: #fff !important;
+            padding: 10px 22px;
+            border-radius: 40px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.2s;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+
+        .whatsapp-btn-header:hover {
+            background: #1da851;
+            transform: scale(1.02);
+            color: #fff;
+        }
+
+        .whatsapp-btn-header i {
+            font-size: 1.2rem;
+        }
+
+        /* ========== HERO / DOCTOR PROFILE ========== */
+        .hero {
+            padding: 60px 0 40px;
+            background: linear-gradient(145deg, #f0f7fc 0%, #ffffff 100%);
+        }
+
+        .hero-grid {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image {
+            flex: 0 0 280px;
+            text-align: center;
+        }
+
+        .doctor-pic {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid #ffffff;
+            box-shadow: 0 20px 35px rgba(11, 79, 108, 0.18);
+            background: #e4edf2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #2b5f7a;
+            font-size: 1rem;
+            overflow: hidden;
+            position: relative;
+            margin: 0 auto;
+        }
+
+        .doctor-pic img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 2;
+        }
+
+        .doctor-pic img.img-hidden {
+            display: none;
+        }
+
+        .doctor-pic .placeholder-text {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .doctor-pic .placeholder-text i {
+            font-size: 3rem;
+            color: #0b4f6c;
+        }
+
+        .doctor-pic .placeholder-text small {
+            font-weight: 400;
+            font-size: 0.8rem;
+            color: #3e5a6b;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .hero-content .badge {
+            background: #d9eaf3;
+            color: #0b4f6c;
+            padding: 6px 16px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 20px;
+            letter-spacing: 0.3px;
+        }
+
+        .hero-content h2 {
+            font-size: 2.7rem;
+            font-weight: 800;
+            color: #0b2f40;
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .hero-content h2 span {
+            color: #0b4f6c;
+            border-bottom: 4px solid #a5d0e6;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            color: #2b4a5c;
+            max-width: 600px;
+            margin-bottom: 28px;
+            font-weight: 400;
+        }
+
+        .cta-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+        }
+
+        .btn-primary {
+            background: #0b4f6c;
+            color: #fff;
+            padding: 14px 36px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 1.1rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 10px 20px rgba(11, 79, 108, 0.25);
+            transition: 0.2s;
+        }
+
+        .btn-primary:hover {
+            background: #083b52;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            border: 2px solid #0b4f6c;
+            background: transparent;
+            padding: 12px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            color: #0b4f6c;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: 0.2s;
+        }
+
+        .btn-outline:hover {
+            background: #e3f0f7;
+        }
+
+        /* ========== TRUST BAR ========== */
+        .trust-bar {
+            background: #ffffff;
+            padding: 18px 0;
+            border-bottom: 1px solid #e2edf3;
+            border-top: 1px solid #e2edf3;
+            margin-bottom: 30px;
+        }
+
+        .trust-items {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 500;
+            color: #1b3b4b;
+        }
+
+        .trust-item i {
+            font-size: 1.8rem;
+            color: #0b4f6c;
+        }
+
+        /* ========== SECTION TITLES ========== */
+        .section-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #0b2f40;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+
+        .section-sub {
+            text-align: center;
+            color: #3e5a6b;
+            margin-bottom: 45px;
+            font-size: 1.1rem;
+        }
+
+        .urdu-sub {
+            font-family: 'Segoe UI', 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', system-ui;
+            direction: rtl;
+            font-size: 1.2rem;
+            line-height: 2;
+        }
+
+        /* ========== TREATMENTS GRID ========== */
+        .treatments {
+            padding: 70px 0;
+            background: #ffffff;
+        }
+
+        .treatment-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 22px;
+        }
+
+        .treatment-card {
+            background: #f9fdff;
+            border-radius: 20px;
+            padding: 22px 18px;
+            border: 1px solid #d6e7f0;
+            transition: 0.2s;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.02);
+        }
+
+        .treatment-card:hover {
+            transform: translateY(-5px);
+            border-color: #0b4f6c;
+            box-shadow: 0 18px 30px -8px rgba(11, 79, 108, 0.15);
+        }
+
+        .treatment-card i {
+            font-size: 2rem;
+            color: #0b4f6c;
+            margin-bottom: 15px;
+        }
+
+        .treatment-card h3 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #0b2f40;
+        }
+
+        .treatment-card .urdu {
+            font-family: 'Segoe UI', 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', system-ui;
+            direction: rtl;
+            color: #1f4b60;
+            font-size: 1.1rem;
+            margin-top: 6px;
+            line-height: 2;
+            border-top: 1px dashed #b8d4e3;
+            padding-top: 10px;
+        }
+
+        .highlight-card {
+            background: #e7f3fa;
+            border-left: 6px solid #0b4f6c;
+            border-radius: 20px;
+            grid-column: span 1;
+            border: 1px solid #b8d4e3;
+        }
+
+        .highlight-card h3 {
+            color: #0b4f6c;
+        }
+
+        .badge-prominent {
+            background: #0b4f6c;
+            color: #fff;
+            font-size: 0.7rem;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: inline-block;
+            margin-bottom: 12px;
+        }
+
+        /* ========== WHATSAPP CTA ========== */
+        .whatsapp-cta {
+            background: #0b4f6c;
+            color: #fff;
+            border-radius: 40px;
+            padding: 50px 40px;
+            margin: 60px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 30px;
+            box-shadow: 0 25px 35px -10px rgba(11, 79, 108, 0.4);
+        }
+
+        .whatsapp-cta h3 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .whatsapp-cta p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .whatsapp-cta .urdu {
+            font-family: 'Segoe UI', 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', system-ui;
+            direction: rtl;
+            font-size: 1.3rem;
+            margin-top: 12px;
+            opacity: 0.95;
+        }
+
+        .btn-whatsapp-big {
+            background: #25D366;
+            color: #0b2f40;
+            padding: 18px 45px;
+            border-radius: 60px;
+            font-weight: 800;
+            font-size: 1.4rem;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            transition: 0.2s;
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+            white-space: nowrap;
+        }
+
+        .btn-whatsapp-big i {
+            font-size: 2rem;
+        }
+
+        .btn-whatsapp-big:hover {
+            background: #1da851;
+            transform: scale(1.03);
+            color: #fff;
+        }
+
+        /* ========== FOOTER ========== */
+        footer {
+            background: #0b2f40;
+            color: #d1e2ec;
+            padding: 45px 0 20px;
+            border-radius: 40px 40px 0 0;
+            margin-top: 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 35px;
+            margin-bottom: 35px;
+        }
+
+        .footer-col h4 {
+            color: #fff;
+            font-size: 1.2rem;
+            margin-bottom: 18px;
+            font-weight: 600;
+        }
+
+        .footer-col p, .footer-col a {
+            color: #b8d4e3;
+            text-decoration: none;
+            line-height: 2;
+            display: block;
+            font-size: 0.98rem;
+        }
+
+        .footer-col a:hover {
+            color: #fff;
+        }
+
+        .footer-col i {
+            margin-right: 10px;
+            width: 20px;
+            color: #6ab0d6;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #1c4b62;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #9ab7c7;
+        }
+
+        /* ========== APPOINTMENT + PAYMENT SECTION ========== */
+        .appointment {
+            padding: 70px 0;
+            background: linear-gradient(180deg, #f2f9fd 0%, #ffffff 100%);
+        }
+
+        .appt-wrap {
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            gap: 28px;
+            align-items: start;
+        }
+
+        .appt-card {
+            background: #fff;
+            border: 1px solid #d6e7f0;
+            border-radius: 24px;
+            padding: 30px 28px;
+            box-shadow: 0 18px 40px -22px rgba(11, 79, 108, 0.35);
+        }
+
+        .appt-card-title {
+            font-size: 1.3rem;
+            color: #0b2f40;
+            margin-bottom: 22px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-bottom: 14px;
+            border-bottom: 2px solid #e7f3fa;
+        }
+
+        .appt-card-title i {
+            color: #0b4f6c;
+        }
+
+        .field {
+            margin-bottom: 16px;
+        }
+
+        .field label {
+            display: block;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #0b2f40;
+            margin-bottom: 7px;
+        }
+
+        .field .opt {
+            font-weight: 400;
+            color: #6b8a9c;
+            font-size: 0.82rem;
+        }
+
+        .field input,
+        .field select,
+        .field textarea {
+            width: 100%;
+            padding: 12px 14px;
+            border: 1.5px solid #cfe2ec;
+            border-radius: 12px;
+            font-size: 0.98rem;
+            font-family: inherit;
+            color: #1f2a3a;
+            background: #fbfdff;
+            transition: 0.2s;
+        }
+
+        .field textarea {
+            resize: vertical;
+        }
+
+        .field input:focus,
+        .field select:focus,
+        .field textarea:focus {
+            outline: none;
+            border-color: #0b4f6c;
+            background: #fff;
+            box-shadow: 0 0 0 3px rgba(11, 79, 108, 0.1);
+        }
+
+        .field-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        /* fee summary */
+        .fee-summary {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            background: linear-gradient(135deg, #0b4f6c, #12698f);
+            color: #fff;
+            border-radius: 18px;
+            padding: 18px 20px;
+            margin-bottom: 22px;
+            flex-wrap: wrap;
+        }
+
+        .fee-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.85;
+            display: block;
+        }
+
+        .fee-amount {
+            font-size: 1.9rem;
+            font-weight: 800;
+            line-height: 1.15;
+        }
+
+        .fee-note {
+            font-size: 0.8rem;
+            opacity: 0.9;
+            max-width: 190px;
+            line-height: 1.5;
+        }
+
+        /* payment method chips */
+        .pay-methods {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .pay-method {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            padding: 12px;
+            border: 1.5px solid #d6e7f0;
+            border-radius: 14px;
+            background: #f9fdff;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: #1f4b60;
+            cursor: pointer;
+            transition: 0.18s;
+            user-select: none;
+        }
+
+        .pay-method i {
+            font-size: 1rem;
+            color: #0b4f6c;
+        }
+
+        .pay-method:hover {
+            border-color: #9dc6dc;
+        }
+
+        .pay-method.active {
+            border-color: #0b4f6c;
+            background: #e7f3fa;
+            box-shadow: 0 8px 18px -10px rgba(11, 79, 108, 0.6);
+            color: #0b2f40;
+        }
+
+        /* payment details panels */
+        .pay-details {
+            border: 1px dashed #b8d4e3;
+            border-radius: 16px;
+            padding: 16px 18px;
+            background: #f7fbfe;
+            margin-bottom: 18px;
+            animation: fadeIn 0.25s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(4px); }
+            to   { opacity: 1; transform: none; }
+        }
+
+        .pay-hint {
+            font-size: 0.85rem;
+            color: #3e5a6b;
+            margin-bottom: 10px;
+            line-height: 1.6;
+            display: flex;
+            gap: 8px;
+        }
+
+        .pay-hint i {
+            color: #0b4f6c;
+            margin-top: 3px;
+            flex-shrink: 0;
+        }
+
+        .acct-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 9px 0;
+            border-bottom: 1px dashed #d6e7f0;
+            font-size: 0.92rem;
+        }
+
+        .acct-row:last-child {
+            border-bottom: none;
+        }
+
+        .acct-label {
+            color: #3e5a6b;
+            flex: 1;
+        }
+
+        .acct-val {
+            font-weight: 700;
+            color: #0b2f40;
+            word-break: break-word;
+            text-align: right;
+        }
+
+        .copy-btn {
+            border: none;
+            background: #e7f3fa;
+            color: #0b4f6c;
+            padding: 5px 10px;
+            border-radius: 8px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.18s;
+            font-family: inherit;
+            white-space: nowrap;
+        }
+
+        .copy-btn:hover {
+            background: #0b4f6c;
+            color: #fff;
+        }
+
+        .btn-pay-now {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: #0b4f6c;
+            color: #fff;
+            text-decoration: none;
+            padding: 14px 20px;
+            border-radius: 50px;
+            font-weight: 700;
+            margin: 6px 0 10px;
+            transition: 0.2s;
+        }
+
+        .btn-pay-now:hover {
+            background: #083b52;
+            transform: translateY(-2px);
+        }
+
+        .pay-small {
+            font-size: 0.78rem;
+            color: #5d7d8e;
+            line-height: 1.6;
+        }
+
+        .btn-submit {
+            width: 100%;
+            border: none;
+            background: #25D366;
+            color: #06301a;
+            font-family: inherit;
+            font-size: 1.05rem;
+            font-weight: 800;
+            padding: 16px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            box-shadow: 0 12px 24px -10px rgba(37, 211, 102, 0.8);
+            transition: 0.2s;
+            margin-bottom: 12px;
+        }
+
+        .btn-submit:hover {
+            background: #1da851;
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        .btn-submit i {
+            font-size: 1.3rem;
+        }
+
+        .policy-note {
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px dashed #d6e7f0;
+            font-size: 0.78rem;
+            color: #6b8a9c;
+            line-height: 1.7;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 800px) {
+            .header-flex {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: center;
+            }
+            .nav-links {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 18px;
+            }
+            .hero-content h2 {
+                font-size: 2rem;
+            }
+            .hero-image {
+                flex: 0 0 200px;
+            }
+            .doctor-pic {
+                width: 200px;
+                height: 200px;
+            }
+            .whatsapp-cta {
+                flex-direction: column;
+                text-align: center;
+                padding: 35px 25px;
+            }
+            .btn-whatsapp-big {
+                white-space: normal;
+                font-size: 1.2rem;
+                padding: 15px 30px;
+            }
+            .trust-items {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .logo-text h1 {
+                font-size: 1.4rem;
+            }
+            .treatment-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* payment / appointment responsive */
+        @media (max-width: 950px) {
+            .appt-wrap {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 560px) {
+            .field-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+            .pay-methods {
+                grid-template-columns: 1fr;
+            }
+            .appt-card {
+                padding: 22px 18px;
+            }
+            .fee-amount {
+                font-size: 1.6rem;
+            }
+            .fee-note {
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container header-flex">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Dr. Muazam's Homeopathy</h1>
+                    <span>Gulberg II, Lahore • Since 2008</span>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="#treatments">Treatments</a>
+                <a href="#appointment">Appointment</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="https://wa.me/923344345410" class="whatsapp-btn-header" target="_blank">
+                    <i class="fab fa-whatsapp"></i> 
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO / DOCTOR PICTURE + INTRO -->
+    <section class="hero" id="about">
+        <div class="container hero-grid">
+            <div class="hero-image">
+                <div class="doctor-pic">
+                    <img src="assets/doctor-profile.png" alt="Dr. Muazam – Homeopathic Consultant"
+                         onerror="this.classList.add('img-hidden')">
+                    <div class="placeholder-text">
+                        <i class="fas fa-user-md"></i>
+                        <span>Dr. Muazam</span>
+                        <small>RHMP</small>
+                    </div>
+                </div>
+                <p style="margin-top: 15px; font-weight: 500; color: #0b4f6c;">Dr. Muazam (RHMP)</p>
+                <p style="font-size: 0.9rem; color: #3e5a6b;">Registered Homeopathic Practitioner</p>
+            </div>
+            <div class="hero-content">
+                <div class="badge"><i class="fas fa-check-circle"></i> Trusted by 10,000+ patients</div>
+                <h2>Gentle, effective <span>homeopathic care</span> for chronic &amp; lifestyle diseases</h2>
+                <p>At Dr. Muazam's Homeopathy, we treat the root cause — not just symptoms. Special focus on <strong>Diabetes, Piles, Skin &amp; Kidney Stones</strong> with personalized remedies.</p>
+                <div class="cta-group">
+                    <a href="#appointment" class="btn-primary"><i class="fas fa-calendar-check"></i> Book &amp; Pay</a>
+                    <a href="https://wa.me/923344345410" class="btn-outline" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <div class="trust-bar">
+        <div class="container trust-items">
+            <div class="trust-item"><i class="fas fa-user-md"></i> 15+ Years Experience</div>
+            <div class="trust-item"><i class="fas fa-flask"></i> 100% Natural Remedies</div>
+            <div class="trust-item"><i class="fas fa-clock"></i> Mon–Sat: 10am – 8pm</div>
+            <div class="trust-item"><i class="fas fa-map-pin"></i> Gulberg II, Lahore</div>
+        </div>
+    </div>
+
+    <!-- TREATMENTS (ENGLISH + URDU) -->
+    <section class="treatments" id="treatments">
+        <div class="container">
+            <h2 class="section-title">Conditions We Treat</h2>
+            <p class="section-sub urdu-sub">ہم درج ذیل امراض کا مؤثر ہومیوپیتھک علاج کرتے ہیں</p>
+            <div class="treatment-grid">
+
+                <!-- Prominent: Diabetes -->
+                <div class="treatment-card highlight-card">
+                    <div class="badge-prominent">Most sought</div>
+                    <i class="fas fa-droplet"></i>
+                    <h3>Diabetes</h3>
+                    <p>Blood sugar regulation, neuropathy support &amp; holistic management.</p>
+                    <div class="urdu">ذیابیطس (شوگر) کا ہومیوپیتھک علاج</div>
+                </div>
+
+                <!-- Prominent: Piles -->
+                <div class="treatment-card highlight-card">
+                    <div class="badge-prominent">Most sought</div>
+                    <i class="fas fa-circle-dot"></i>
+                    <h3>Piles (Bawaseer)</h3>
+                    <p>Relief from pain, bleeding and inflammation without surgery.</p>
+                    <div class="urdu">باواسیر (پائلز) کا مؤثر علاج</div>
+                </div>
+
+                <!-- Prominent: Skin -->
+                <div class="treatment-card highlight-card">
+                    <div class="badge-prominent">Most sought</div>
+                    <i class="fas fa-hand-dots"></i>
+                    <h3>Skin Allergies</h3>
+                    <p>Eczema, psoriasis, urticaria, acne &amp; chronic itching.</p>
+                    <div class="urdu">جلد کی الرجی، خارش، چھائیاں</div>
+                </div>
+
+                <!-- Prominent: Kidney Stones -->
+                <div class="treatment-card highlight-card">
+                    <div class="badge-prominent">Most sought</div>
+                    <i class="fas fa-kidney"></i>
+                    <h3>Kidney Stones</h3>
+                    <p>Natural dissolution &amp; prevention of renal calculi.</p>
+                    <div class="urdu">گردے کی پتھری کا علاج</div>
+                </div>
+
+                <!-- Other treatments -->
+                <div class="treatment-card">
+                    <i class="fas fa-hand"></i>
+                    <h3>Numbness of Hand &amp; Feet</h3>
+                    <p>Neuropathy, tingling &amp; peripheral nerve support.</p>
+                    <div class="urdu">ہاتھ پاؤں میں سنسناہٹ / بے حسی</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Loss of Appetite</h3>
+                    <p>Improves digestion &amp; natural hunger.</p>
+                    <div class="urdu">بھوک کی کمی</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-stomach"></i>
+                    <h3>Stomach Ailments</h3>
+                    <p>Acidity, gas, indigestion, IBS.</p>
+                    <div class="urdu">معدے کے امراض</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-fire"></i>
+                    <h3>Chronic Burning of Stomach</h3>
+                    <p>Gastritis, hyperacidity &amp; ulcers.</p>
+                    <div class="urdu">معدے کی دائمی جلن</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-liver"></i>
+                    <h3>Hepatitis</h3>
+                    <p>Liver support, jaundice &amp; inflammation.</p>
+                    <div class="urdu">یرقان / ہیپاٹائٹس</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-bone"></i>
+                    <h3>Sciatica &amp; Backache</h3>
+                    <p>Nerve pain, slip disc, spinal issues.</p>
+                    <div class="urdu">عرق النساء، کمر درد، ریڑھ کی ہڈی</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Palpitation &amp; Heart Weakness</h3>
+                    <p>Irregular heartbeat, anxiety, weakness.</p>
+                    <div class="urdu">دل کی دھڑکن، کمزوری</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-lungs"></i>
+                    <h3>Respiration Rapid &amp; Weak</h3>
+                    <p>Breathlessness, asthma support.</p>
+                    <div class="urdu">سانس کی تنگی / تیز اور کمزور سانس</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-nose"></i>
+                    <h3>Sinusitis &amp; Nasal Polyps</h3>
+                    <p>Chronic sinus, blockage, polyps.</p>
+                    <div class="urdu">سائنوسائٹس اور ناک کے پھوڑے</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-head-side-cough"></i>
+                    <h3>Chronic Flu, Cough &amp; Fevers</h3>
+                    <p>Recurrent infections, low immunity.</p>
+                    <div class="urdu">دائمی نزلہ زکام، کھانسی اور بخار</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Abnormal Growths</h3>
+                    <p>Fibroids, cysts, warts, tumors support.</p>
+                    <div class="urdu">غیر معمولی گانٹھیں / رسولیاں</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-wheelchair"></i>
+                    <h3>Paralysis</h3>
+                    <p>Facial palsy, hemiplegia, nerve recovery.</p>
+                    <div class="urdu">فالج / لقوہ</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-dumbbell"></i>
+                    <h3>Nervous &amp; Muscular Weakness</h3>
+                    <p>Fatigue, tremors, muscle wasting.</p>
+                    <div class="urdu">اعصابی و عضلاتی کمزوری</div>
+                </div>
+                <div class="treatment-card">
+                    <i class="fas fa-swelling"></i>
+                    <h3>Chronic Swelling</h3>
+                    <p>Edema, lymph congestion, inflammation.</p>
+                    <div class="urdu">دائمی سوجن</div>
+                </div>
+            </div>
+
+            <!-- small note -->
+            <p style="text-align: center; margin-top: 40px; font-style: italic; color: #3e5a6b;">
+                <i class="fas fa-seedling" style="color: #0b4f6c;"></i>
+                All treatments are personalized after a detailed case-taking.
+            </p>
+        </div>
+    </section>
+
+    <!-- ================= APPOINTMENT + PAYMENT ================= -->
+    <section class="appointment" id="appointment">
+        <div class="container">
+            <h2 class="section-title">Book Appointment &amp; Pay</h2>
+            <p class="section-sub urdu-sub">اپائنٹمنٹ بک کریں اور فیس آن لائن ادا کریں</p>
+
+            <div class="appt-wrap">
+
+                <!-- ---------- LEFT: APPOINTMENT FORM ---------- -->
+                <form class="appt-card" id="apptForm" novalidate>
+                    <h3 class="appt-card-title"><i class="fas fa-calendar-check"></i> Appointment Details</h3>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="pName">Full Name *</label>
+                            <input id="pName" type="text" placeholder="e.g. Ahmed Khan" required>
+                        </div>
+                        <div class="field">
+                            <label for="pPhone">Mobile / WhatsApp *</label>
+                            <input id="pPhone" type="tel" placeholder="03XX-XXXXXXX" required>
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="pCity">City</label>
+                            <input id="pCity" type="text" placeholder="Lahore">
+                        </div>
+                        <div class="field">
+                            <label for="pMode">Consultation Mode</label>
+                            <select id="pMode">
+                                <option>In-clinic (Gulberg II, Lahore)</option>
+                                <option>Online / Video call</option>
+                                <option>Home visit (Lahore only)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="service">Service / Fee *</label>
+                        <select id="service">
+                            <option data-fee="1500">First Consultation (In-clinic) — Rs. 1,500</option>
+                            <option data-fee="1200">Online Video Consultation — Rs. 1,200</option>
+                            <option data-fee="800">Follow-up Visit — Rs. 800</option>
+                            <option data-fee="2500">Home Visit (within Lahore) — Rs. 2,500</option>
+                            <option data-fee="250">Medicine Home Delivery — Rs. 250</option>
+                        </select>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field">
+                            <label for="pDate">Preferred Date</label>
+                            <input id="pDate" type="date">
+                        </div>
+                        <div class="field">
+                            <label for="pTime">Preferred Time</label>
+                            <select id="pTime">
+                                <option>10:00 AM – 12:00 PM</option>
+                                <option>12:00 PM – 03:00 PM</option>
+                                <option>03:00 PM – 06:00 PM</option>
+                                <option>06:00 PM – 08:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="pIssue">Main Complaint / Condition</label>
+                        <textarea id="pIssue" rows="3" placeholder="e.g. Diabetes, Piles, Skin allergy, Kidney stones..."></textarea>
+                    </div>
+
+                    <p class="policy-note">
+                        <i class="fas fa-info-circle"></i>
+                        Clinic hours: Mon–Sat, 10:00 AM – 8:00 PM. Sunday closed.
+                        Please arrive 10 minutes before your slot.
+                    </p>
+                </form>
+
+                <!-- ---------- RIGHT: PAYMENT ---------- -->
+                <div class="appt-card">
+                    <h3 class="appt-card-title"><i class="fas fa-credit-card"></i> Payment Method</h3>
+
+                    <div class="fee-summary">
+                        <div>
+                            <span class="fee-label">Payable now</span>
+                            <div class="fee-amount" id="feeAmount">Rs. 1,500</div>
+                        </div>
+                        <div class="fee-note">Advance payment confirms your slot.<br>Balance (if any) at the clinic.</div>
+                    </div>
+
+                    <div class="pay-methods" id="payMethods">
+                        <div class="pay-method active" data-method="jazzcash">
+                            <i class="fas fa-mobile-alt"></i> JazzCash
+                        </div>
+                        <div class="pay-method" data-method="easypaisa">
+                            <i class="fas fa-mobile-alt"></i> EasyPaisa
+                        </div>
+                        <div class="pay-method" data-method="bank">
+                            <i class="fas fa-university"></i> Bank Transfer
+                        </div>
+                        <div class="pay-method" data-method="card">
+                            <i class="fas fa-credit-card"></i> Debit / Credit Card
+                        </div>
+                        <div class="pay-method" data-method="cash">
+                            <i class="fas fa-money-bill-wave"></i> Cash at Clinic
+                        </div>
+                    </div>
+
+                    <!-- JazzCash -->
+                    <div class="pay-details" id="pay-jazzcash">
+                        <p class="pay-hint">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Open the JazzCash app → <strong>Send Money → Mobile Account</strong>, send the amount, then enter the Transaction ID (TID) below.</span>
+                        </p>
+                        <div class="acct-row">
+                            <span class="acct-label">Account Title</span>
+                            <span class="acct-val">Muazzam Shehzad</span>
+                        </div>
+                        <div class="acct-row">
+                            <span class="acct-label">JazzCash Number</span>
+                            <span class="acct-val">0334-4345410</span>
+                            <button type="button" class="copy-btn" data-copy="03344345410">
+                                <i class="far fa-copy"></i> Copy
+                            </button>
+                        </div>
+                        <div class="acct-row">
+                            <span class="acct-label">Amount</span>
+                            <span class="acct-val pay-amount">Rs. 1,500</span>
+                        </div>
+                    </div>
+
+                    <!-- EasyPaisa -->
+                    <div class="pay-details" id="pay-easypaisa" style="display:none;">
+                        <p class="pay-hint">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Open the EasyPaisa app → <strong>Send Money → EasyPaisa Account</strong>, send the amount, then enter the Transaction ID (TID) below.</span>
+                        </p>
+                        <div class="acct-row">
+                            <span class="acct-label">Account Title</span>
+                            <span class="acct-val">Muazzam Shehzad</span>
+                        </div>
+                        <div class="acct-row">
+                            <span class="acct-label">EasyPaisa Number</span>
+                            <span class="acct-val">0334-4345410</span>
+                            <button type="button" class="copy-btn" data-copy="03344345410">
+                                <i class="far fa-copy"></i> Copy
+                            </button>
+                        </div>
+                        <div class="acct-row">
+                            <span class="acct-label">Amount</span>
+                            <span class="acct-val pay-amount">Rs. 1,500</span>
+                        </div>
+                    </div>
+
+                    <!-- Bank Transfer -->
+                    <div class="pay-details" id="pay-bank" style="display:none;">
+                        <p class="pay-hint">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Transfer via IBAN / online banking or visit any branch. Share the deposit slip or screenshot on WhatsApp.</span>
+                        </p>
+                        <div class="acct-row">
+                            <span class="acct-label">Bank</span>
+                            <span class="acct-val">Meezan Bank Ltd</span>
+                        </div>
+                        <div class="acct-row">
+                            <span class="acct-label">Account Title</span>
+                            <span class="acct-val">Dr. Muazam Homeopathy</span>
+                        </div>
+                        <div class="acct-row">
+                            <span class="acct-label">Account Number</span>
+                            <span class="acct-val">0123 4567 8901 2345</span>
+                            <button type="button" class="copy-btn" data-copy="0123456789012345">
+                                <i class="far fa-copy"></i> Copy
+                            </button>
+                        </div>
+                        <div class="acct-row">
+                            <span class="acct-label">IBAN</span>
+                            <span class="acct-val">PK00MEZN0000000123456789</span>
+                            <button type="button" class="copy-btn" data-copy="PK00MEZN0000000123456789">
+                                <i class="far fa-copy"></i> Copy
+                            </button>
+                        </div>
+                        <div class="acct-row">
+                            <span class="acct-label">Amount</span>
+                            <span class="acct-val pay-amount">Rs. 1,500</span>
+                        </div>
+                    </div>
+
+                    <!-- Card / Online -->
+                    <div class="pay-details" id="pay-card" style="display:none;">
+                        <p class="pay-hint">
+                            <i class="fas fa-lock"></i>
+                            <span>Secure checkout powered by Safepay — Visa, Mastercard &amp; UnionPay accepted. You will be redirected to a secure payment page.</span>
+                        </p>
+                        <!-- 🔁 Replace the href below with your real Safepay / PayFast payment link -->
+                        <a class="btn-pay-now"
+                           href="https://pay.safepay.pk/dr-muazam-homeopathy"
+                           target="_blank" rel="noopener">
+                            <i class="fas fa-credit-card"></i>
+                            Pay <span class="pay-amount">Rs. 1,500</span> by Card
+                        </a>
+                        <p class="pay-small">After a successful payment, copy the reference number and paste it in the field below.</p>
+                    </div>
+
+                    <!-- Cash at Clinic -->
+                    <div class="pay-details" id="pay-cash" style="display:none;">
+                        <p class="pay-hint">
+                            <i class="fas fa-map-pin"></i>
+                            <span>Pay in cash at the clinic reception. Your slot is held for 30 minutes past the appointment time.</span>
+                        </p>
+                        <div class="acct-row">
+                            <span class="acct-label">Clinic</span>
+                            <span class="acct-val">Dr. Muazam's Homeopathy, Gulberg II, Lahore</span>
+                        </div>
+                        <div class="acct-row">
+                            <span class="acct-label">Timing</span>
+                            <span class="acct-val">Mon–Sat, 10:00 AM – 8:00 PM</span>
+                        </div>
+                    </div>
+
+                    <!-- Transaction ID -->
+                    <div class="field" id="txnWrap">
+                        <label for="pTxn">Transaction ID / TID <span class="opt">(from your payment receipt)</span></label>
+                        <input id="pTxn" type="text" placeholder="e.g. 1234567890">
+                    </div>
+
+                    <button type="submit" class="btn-submit">
+                        <i class="fab fa-whatsapp"></i> Send Booking &amp; Payment Details
+                    </button>
+
+                    <p class="pay-small">
+                        <i class="fas fa-shield-alt"></i>
+                        Your details open directly in the clinic's WhatsApp chat. Please attach the payment
+                        screenshot there so we can confirm your appointment.
+                    </p>
+
+                    <p class="policy-note">
+                        <strong>Payment policy:</strong> Consultation fees are non-refundable but freely
+                        reschedulable up to 4 hours before the appointment. Follow-up within 15 days is
+                        charged at the discounted follow-up rate.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- WHATSAPP CTA SECTION -->
+    <div class="container">
+        <div class="whatsapp-cta">
+            <div>
+                <h3>Need consultation? <br>Message on WhatsApp</h3>
+                <p>Get a quick response &amp; appointment.</p>
+                <div class="urdu"> ابھی رابطہ کریں </div>
+            </div>
+            <a href="https://wa.me/923344345410" class="btn-whatsapp-big" target="_blank">
+                <i class="fab fa-whatsapp"></i> 0334-4345410
+            </a>
+        </div>
+    </div>
+
+    <!-- FOOTER / CONTACT -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Dr. Muazam's Homeopathy</h4>
+                    <p><i class="fas fa-map-pin"></i> Gulberg II, Lahore, Pakistan</p>
+                    <p><i class="fas fa-phone-alt"></i> 0334-4345410 (WhatsApp &amp; Calls)</p>
+                    <p><i class="fas fa-envelope"></i> info@drMuazamhomeopathy.com</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Clinic Hours</h4>
+                    <p><i class="fas fa-clock"></i> Mon – Sat: 10:00 AM – 8:00 PM</p>
+                    <p><i class="fas fa-clock"></i> Sunday: Closed (Emergency on call)</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#treatments"><i class="fas fa-chevron-right"></i> Treatments</a>
+                    <a href="#appointment"><i class="fas fa-chevron-right"></i> Book &amp; Pay</a>
+                    <a href="#about"><i class="fas fa-chevron-right"></i> About Doctor</a>
+                    <a href="https://wa.me/923344345410" target="_blank"><i class="fas fa-chevron-right"></i> WhatsApp Appointment</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+                    <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2025 Dr. Muazam's Homeopathy, Gulberg Lahore. All rights reserved. | Homeopathic care with integrity.
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= SCRIPT ================= -->
+    <script>
+        /* ---------- Payment method switching ---------- */
+        const methodBtns = document.querySelectorAll('.pay-method');
+        const panels = document.querySelectorAll('.pay-details');
+        const txnWrap = document.getElementById('txnWrap');
+
+        methodBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                methodBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const m = btn.dataset.method;
+                panels.forEach(p => {
+                    p.style.display = (p.id === 'pay-' + m) ? 'block' : 'none';
+                });
+                txnWrap.style.display = (m === 'cash') ? 'none' : 'block';
+            });
+        });
+
+        /* ---------- Fee auto-update ---------- */
+        const serviceSel = document.getElementById('service');
+        const money = n => 'Rs. ' + Number(n).toLocaleString('en-PK');
+
+        function updateFee() {
+            const opt = serviceSel.options[serviceSel.selectedIndex];
+            const fee = opt.dataset.fee;
+            document.getElementById('feeAmount').textContent = money(fee);
+            document.querySelectorAll('.pay-amount').forEach(el => el.textContent = money(fee));
+        }
+        serviceSel.addEventListener('change', updateFee);
+        updateFee();
+
+        /* ---------- Copy-to-clipboard ---------- */
+        document.addEventListener('click', e => {
+            const btn = e.target.closest('.copy-btn');
+            if (!btn) return;
+            const text = btn.dataset.copy;
+
+            const done = () => {
+                const original = btn.innerHTML;
+                btn.innerHTML = '<i class="fas fa-check"></i> Copied';
+                setTimeout(() => { btn.innerHTML = original; }, 1600);
+            };
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(text).then(done).catch(() => {});
+            } else {
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                document.body.appendChild(ta);
+                ta.select();
+                try { document.execCommand('copy'); done(); } catch (err) {}
+                document.body.removeChild(ta);
+            }
+        });
+
+        /* ---------- Submit → WhatsApp ---------- */
+        document.getElementById('apptForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const name = document.getElementById('pName').value.trim();
+            const phone = document.getElementById('pPhone').value.trim();
+
+            if (!name || !phone) {
+                alert('Please enter your name and mobile number to continue.');
+                return;
+            }
+
+            const active = document.querySelector('.pay-method.active');
+            const methodLabel = active ? active.textContent.trim() : '—';
+            const methodKey = active ? active.dataset.method : '';
+            const serviceText = serviceSel.options[serviceSel.selectedIndex].text;
+            const txn = document.getElementById('pTxn').value.trim();
+            const fee = serviceSel.options[serviceSel.selectedIndex].dataset.fee;
+
+            const lines = [
+                '*NEW APPOINTMENT REQUEST*',
+                '------------------------------',
+                'Name: ' + name,
+                'Mobile: ' + phone,
+                'City: ' + (document.getElementById('pCity').value.trim() || '—'),
+                'Consultation: ' + document.getElementById('pMode').value,
+                'Service: ' + serviceText,
+                'Preferred Date: ' + (document.getElementById('pDate').value || '—'),
+                'Preferred Time: ' + document.getElementById('pTime').value,
+                'Complaint: ' + (document.getElementById('pIssue').value.trim() || '—'),
+                '------------------------------',
+                'Amount: ' + money(fee),
+                'Payment Method: ' + methodLabel,
+                'Transaction ID: ' + (txn || (methodKey === 'cash' ? 'Cash at clinic' : '—')),
+                '------------------------------',
+                'Sent from the website booking form.'
+            ];
+
+            window.open(
+                'https://wa.me/923344345410?text=' + encodeURIComponent(lines.join('\n')),
+                '_blank'
+            );
+        });
+    </script>
+</body>
+</html>
